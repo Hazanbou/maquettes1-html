@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        #a{
+            width:90vw;
+            height:55vh;
+            border:1px solid black;
+            border-radius: 20px;
+            background: linear-gradient( to right, rgb(167, 167, 223), transparent);
+            margin-inline: auto;
+        }
+    </style>
+</head>
+<body>
+    <form id="a" action="dimo7.html" method="get">
+        <fieldset>
+            <legend>Client</legend>
+    <table>
+        <tr>
+            <td>
+        <label>civilite :</label> </td>
+        <td>
+        <input type="radio" name="civilite">Mademosielle
+        <input type="radio" name="civilite">Madame
+        <input type="radio" name="civilite">Monsieur</td>
+        </tr>
+        <tr>
+        <td><label for="nom/prenom">Nom/Prenom :</label></td>
+        <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td><label for="adress">Adress :</label></td>
+            <td><textarea name="adress" id="adress" rows="3" cols="21"></textarea></td>
+        </tr>
+        <tr>
+            <td><label for="Nos postal"> Nos postal/</label></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td><label for="localite">Localite:</label></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td><label for="pays">Pays:</label></td>
+            <td>
+                <select name="Pays" id="Pays">
+                    <option value="maroc">Maroc</option>
+                    <option value="france">France</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td><label for="platephorme">Platephorme(s):</label></td>
+            <td><input type="checkbox">Windows
+                <input type="checkbox">Macintoch
+                <input type="checkbox">Unix</td>
+        </tr>
+        <tr>
+            <td><label for="Application">Application :</label></td>
+            <td>
+                <select name="" id="">
+                <optgroup label="Bureautique">
+                    <option value="">SGBD</option>
+                    <option value="">DAO</option>
+                </optgroup>
+                <optgroup label="Internet">
+                    <option value="">Statistique</option>
+                </optgroup>
+                </select>
+            </td>
+        </tr>
+    </table>
+        </fieldset>
+        <button>soumettre formulaire</button>
+        <button>Effacer</button>
+    </form>
+</body>
+</html>
