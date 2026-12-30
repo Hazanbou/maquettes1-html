@@ -13,13 +13,19 @@
             background: linear-gradient( to right, rgb(167, 167, 223), transparent);
             margin-inline: auto;
         }
+        legend{
+            background-color: crimson;
+        }
+        button{
+            margin-left: 80px;
+        }
     </style>
 </head>
 <body>
     <form id="a" action="dimo7.html" method="get">
         <fieldset>
             <legend>Client</legend>
-    <table>
+    <table cellspacing="8">
         <tr>
             <td>
         <label>civilite :</label> </td>
@@ -37,11 +43,7 @@
             <td><textarea name="adress" id="adress" rows="3" cols="21"></textarea></td>
         </tr>
         <tr>
-            <td><label for="Nos postal"> Nos postal/</label></td>
-            <td><input type="text"></td>
-        </tr>
-        <tr>
-            <td><label for="localite">Localite:</label></td>
+            <td><label for="Nos postal"> Nos postal/Localite:</label></td>
             <td><input type="text"></td>
         </tr>
         <tr>

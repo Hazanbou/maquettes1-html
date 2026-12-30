@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        header{
+            width: 90vw;
+            height: 60vh;
+            border: 1px solid gray;
+            border-radius:10px;
+        }
+        #a{
+            width: 90vw;
+            height: 10px;
+            background-color:lightseagreen;
+        }
+        h1{
+            color:lightseagreen ;
+            padding-inline:20px;
+            margin-top: -3px;
+            
+        }
+        p{
+            color:gray;
+            padding-inline:20px;
+            margin-top: -15px;
+        }
+        .a{
+            color: red;
+        }
+        table{
+            width:100%;
+        }
+        input{
+            width: 35vw;
+            height: 25px;
+        }
+        select{
+            width: 35vw;
+            height: 30px;            
+        }
+        table tr:last-of-type td:last-of-type{
+            text-align:end;
+            color: gray;
+        }
+        button[type="reset"]{
+            padding:8px ;
+            box-sizing: none;
+            border-radius: 10px;
+            background-color:lightseagreen ;
+        }
+        button[type="submit"]{
+            margin-left: 15px;
+            height: 25px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div id="a"></div>
+        <h1>Reserver un sejour</h1>
+        <p>Completez les information de votre reservation</p>
+    
+    <form action="#" id="b" method="get">
+        <table cellspacing="15">
+            <tr>
+                <td>
+                    <label for="Reference client ">Reference client <span class="a">*</span></label><br>
+                   <input type="text" placeholder="Ex.CL482" required pattern="(CL)[1-9]{3}" >
+                </td>
+                <td>
+                    <label for="Tele">Telephone <span class="a">*</span></label><br>
+                    <input type="text" placeholder="Ex.+212612345678" required pattern="(+212)(6|7)[1-9]{8}">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="date">Date d`arrivee <span class="a">*</span></label><br>
+                    <input type="date" placeholder="jj/mm/aaaa" required>
+                </td>
+                <td>
+                    <label for="nmbr">Nombre de personnes <span class="a">*</span></label><br>
+                    <select name="" id="" required >
+                        <option value="" selected disabled>Choisir...</option>
+                        <option value="">1 personne</option>
+                        <option value="">2 personne</option>
+                        <option value="">3 personne</option>
+                        <option value="">4 personne</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="code">Code promotionnel <span class="a">*</span></label><br>
+                    <input type="text" placeholder="Ex.PROMO25" pattern="(PROMO)[1-9]{2}">
+                </td>
+                <td>
+                    <label for="chambre">Type de chambre <span class="a">*</span></label><br>
+                    <select name="choiser un type de chambre" id="">
+                        <option value="" selected disabled>choiser un type de chambre</option>
+                        <option value="">Simple</option>
+                        <option value="">Double</option>
+                        <option value="">Suite</option>
+                    </select>
+                </td>
+            </tr>
+        <tr>
+            <td>
+                <button type="reset">Reserver</button>
+                <button type="submit">Reinitialiser</button>
+            </td>
+            <td>
+                *champs obligatoires
+            </td>
+        </tr>
+        </table>
+
+    </form>
+    </header>
+</body>
+</html>
